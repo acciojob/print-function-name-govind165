@@ -2,5 +2,5 @@
 function functionName() {
 	alert("FunctionName");
  {
-function();
+
 	
